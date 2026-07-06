@@ -12,4 +12,6 @@ declare module 'lucide-vue-next' {
   export const Mail: DefineComponent<{ class?: string }>
   export const Moon: DefineComponent<{ class?: string }>
   export const Sun: DefineComponent<{ class?: string }>
+  export const Briefcase: DefineComponent<{ class?: string }>
+  export const GraduationCap: DefineComponent<{ class?: string }>
 }
