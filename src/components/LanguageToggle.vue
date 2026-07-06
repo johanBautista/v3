@@ -1,11 +1,14 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
+import i18n from '@/i18n'
 
-const { locale, t } = useI18n()
+const { t } = useI18n()
 
 const codes = ['en', 'es'] as const
 
-function setLang(code: string) {
+const locale = i18n.global.locale
+
+function setLang(code: 'en' | 'es') {
   locale.value = code
 }
 </script>

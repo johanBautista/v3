@@ -1,9 +1,13 @@
 <script setup lang="ts">
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
+
 const stats = [
-  { label: 'Total contributions', value: '2,480' },
-  { label: 'Public repositories', value: '48' },
-  { label: 'Stars earned', value: '1.2k' },
-  { label: 'Current streak', value: '36 days' },
+  { key: 'totalContributions', value: '2,480' },
+  { key: 'publicRepositories', value: '48' },
+  { key: 'starsEarned', value: '1.2k' },
+  { key: 'currentStreak', value: '36 days' },
 ]
 
 const languages = [
@@ -18,21 +22,21 @@ const languages = [
 <template>
   <section class="border-t border-border">
     <div class="mx-auto max-w-5xl px-6 py-16 sm:py-24">
-      <h2 class="text-sm font-medium uppercase tracking-widest text-muted-foreground">GitHub Stats</h2>
+      <h2 class="text-sm font-medium uppercase tracking-widest text-muted-foreground">{{ t('stats.title') }}</h2>
       <div class="mt-8 grid gap-6 lg:grid-cols-2">
         <div class="grid grid-cols-2 gap-4">
           <div
             v-for="stat in stats"
-            :key="stat.label"
+            :key="stat.key"
             class="rounded-2xl border border-border bg-card p-6"
           >
             <p class="text-3xl font-semibold tracking-tight text-foreground">{{ stat.value }}</p>
-            <p class="mt-2 text-sm text-muted-foreground">{{ stat.label }}</p>
+            <p class="mt-2 text-sm text-muted-foreground">{{ t(`stats.${stat.key}`) }}</p>
           </div>
         </div>
 
         <div class="rounded-2xl border border-border bg-card p-6">
-          <p class="text-sm font-medium text-foreground">Most used languages</p>
+          <p class="text-sm font-medium text-foreground">{{ t('stats.mostUsedLanguages') }}</p>
           <div class="mt-5 flex h-2.5 w-full overflow-hidden rounded-full">
             <div
               v-for="lang in languages"
