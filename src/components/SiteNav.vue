@@ -39,12 +39,12 @@ const textLogo = "</>";
       <div class="flex items-center gap-2">
         <ThemeToggle />
         <LanguageToggle />
-        <a
+        <!-- <a
           href="#contact"
           class="rounded-full bg-primary px-4 py-2 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-90 shrink-0"
         >
           {{ t("nav.cta") }}
-        </a>
+        </a> -->
       </div>
     </nav>
   </header>

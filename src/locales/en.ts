@@ -17,6 +17,7 @@ export default {
     linkedin: "LinkedIn",
     email: "Email",
     githubLabel: "GitHub",
+    github: "GitHub",
   },
   about: {
     title: "About",
