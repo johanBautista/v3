@@ -1,12 +1,24 @@
 <!doctype html>
-<html lang="en" class="bg-background">
+<html lang="en">
   <head>
+    <script>
+      (function () {
+        var theme = localStorage.getItem("theme");
+        if (
+          theme === "dark" ||
+          (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches)
+        ) {
+          document.documentElement.classList.add("dark");
+        }
+        var lang = localStorage.getItem("lang");
+        if (lang) document.documentElement.lang = lang;
+      })();
+    </script>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#ffffff" />
-    <title>Johan Bautista — Frontend Engineer</title>
+    <title>Frontend Engineer | JBautista</title>
     <meta
       name="description"
       content="Frontend Engineer building scalable, accessible and high-performance web applications with React, TypeScript and modern tooling."
