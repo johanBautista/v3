@@ -22,6 +22,7 @@ export default {
     linkedin: "LinkedIn",
     email: "Correo",
     githubLabel: "GitHub",
+    github: "GitHub",
   },
   about: {
     title: "Sobre mí",
