@@ -2,8 +2,9 @@ export default {
   nav: {
     links: {
       about: "Sobre mí",
-      work: "Proyectos",
+      experience: "Experiencia",
       stack: "Stack",
+      work: "Side Projects",
       contact: "Contacto",
     },
     name: "Johan Bautista",
@@ -18,7 +19,7 @@ export default {
     role: "Frontend Engineer",
     description:
       "Creando aplicaciones web escalables, accesibles y de alto rendimiento con Vue, TypeScript y herramientas modernas.",
-    viewPortfolio: "Ver Portafolio",
+    viewCV: "Ver CV",
     linkedin: "LinkedIn",
     email: "Correo",
     githubLabel: "GitHub",
@@ -27,13 +28,13 @@ export default {
   about: {
     title: "Sobre mí",
     description:
-      "Construyo interfaces que se sienten sin esfuerzo — rápidas, accesibles y con píxeles perfectos desde el prototipo hasta la producción.",
+      "Construyo interfaces que se sienten sin esfuerzo — rápidas, accesibles y con píxel-perfect desde el prototipo hasta producción.",
     points: [
       "Más de 5 años creando aplicaciones web en producción",
       "Especializado en Vue, TypeScript y sistemas de diseño",
       "Experiencia en fintech, e-commerce y SaaS",
       "Apasionado por la accesibilidad y el rendimiento",
-      "Actualmente abierto a roles senior de frontend",
+      "Actualmente abierto a roles Mid-Senior de frontend",
     ],
   },
   highlights: {
@@ -42,7 +43,7 @@ export default {
       loadTimes: {
         title: "Carga SPA más rápida",
         description:
-          "División de bundles optimizada, carga diferida y caché en aplicaciones Vue grandes.",
+          "División de bundles optimizada, carga diferida y caché en aplicaciones Vue.",
       },
       components: {
         title: "Componentes reutilizables enviados",
@@ -85,6 +86,13 @@ export default {
         description:
           "Biblioteca de componentes documentada y accesible que impulsa productos en múltiples equipos.",
       },
+      r3_ikarios: {
+        description: "Reloj Creativo — Extensión Firefox basada en p5.js",
+      },
+      sign2text: {
+        description:
+          "Aplicación móvil que convierte lenguaje de señas a texto en tiempo real usando la cámara del dispositivo.",
+      },
     },
     liveDemo: "Demo en Vivo",
     repository: "Repositorio",
@@ -122,7 +130,7 @@ export default {
       },
       {
         org: "IT RECRUITER TALENT S.L.",
-        period: "Mar 2025 – Actualidad",
+        period: "Mar 2025 – May 2026",
         role: "Frontend Engineer",
         points: [
           "Diseño y desarrollo Web Components reutilizables para estandarizar patrones de interfaz y acelerar el desarrollo de herramientas internas.",
@@ -133,6 +141,7 @@ export default {
           "JavaScript",
           "Web Components",
           "CSS",
+          "TailwindCSS",
           "Testing",
           "Git",
           "Figma",
@@ -174,6 +183,8 @@ export default {
           "Vue 3",
           "TypeScript",
           "React",
+          "Next.js",
+          "Nuxt.js",
           "Sass",
           "Bootstrap",
           "Atomic CSS",
@@ -225,7 +236,7 @@ export default {
   contact: {
     title: "Contacto",
     description:
-      "¿Tienes un proyecto en mente o solo quieres saludar? Hablemos.",
+      "¿Tienes un proyecto en mente o quieres hablar de tecnología e IA? Hablemos.",
     portfolio: "Portafolio",
     linkedin: "LinkedIn",
     email: "Correo",

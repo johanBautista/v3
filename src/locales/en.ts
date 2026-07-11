@@ -1,6 +1,12 @@
 export default {
   nav: {
-    links: { about: "About", work: "Work", stack: "Stack", contact: "Contact" },
+    links: {
+      about: "About",
+      experience: "Experience",
+      stack: "Stack",
+      work: "Side Projects",
+      contact: "Contact",
+    },
     name: "Johan Bautista",
     role: "Frontend Engineer",
     cta: "Get in touch",
@@ -13,7 +19,7 @@ export default {
     role: "Frontend Engineer",
     description:
       "Building scalable, accessible and high-performance web applications with Vue, TypeScript and modern tooling.",
-    viewPortfolio: "View Portfolio",
+    viewCV: "View CV",
     linkedin: "LinkedIn",
     email: "Email",
     githubLabel: "GitHub",
@@ -28,7 +34,7 @@ export default {
       "Specialized in Vue, TypeScript & design systems",
       "Experience across fintech, e-commerce & SaaS",
       "Passionate about accessibility and performance",
-      "Currently open to senior frontend roles",
+      "Currently open to Mid-Senior frontend roles",
     ],
   },
   highlights: {
@@ -80,6 +86,13 @@ export default {
         description:
           "A documented, accessible component library powering products across multiple teams.",
       },
+      r3_ikarios: {
+        description: "Creative Clock — Firefox Extension based on p5.js",
+      },
+      sign2text: {
+        description:
+          "Mobile application that converts sign language to text in real-time using the device's camera.",
+      },
     },
     liveDemo: "Live Demo",
     repository: "Repository",
@@ -117,7 +130,7 @@ export default {
       },
       {
         org: "IT RECRUITER TALENT S.L.",
-        period: "Mar 2025 – Present",
+        period: "Mar 2025 – May 2026",
         role: "Frontend Engineer",
         points: [
           "Design and develop reusable Web Components to standardise interface patterns and accelerate internal tooling development.",
@@ -128,6 +141,7 @@ export default {
           "JavaScript",
           "Web Components",
           "CSS",
+          "TailwindCSS",
           "Testing",
           "Git",
           "Figma",
@@ -169,6 +183,8 @@ export default {
           "Vue 3",
           "TypeScript",
           "React",
+          "Next.js",
+          "Nuxt.js",
           "Sass",
           "Bootstrap",
           "Atomic CSS",
@@ -219,7 +235,8 @@ export default {
   },
   contact: {
     title: "Contact",
-    description: "Have a project in mind or just want to say hi? Let's talk.",
+    description:
+      "Have a project in mind or want to talk tech and AI? Let's connect.",
     portfolio: "Portfolio",
     linkedin: "LinkedIn",
     email: "Email",

@@ -39,15 +39,15 @@ const { t } = useI18n();
     </p>
 
     <div class="mt-10 flex flex-wrap items-center gap-3">
-      <!-- <a
-        href="https://example.com"
-        target="_blank"
-        rel="noreferrer"
+      <a
         class="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://drive.google.com/file/d/1B4jeGC1rb8ao0ZeSlzJBF_Y_AM2WcjDu/view?usp=sharing"
       >
-        {{ t("hero.viewPortfolio") }}
+        {{ t("hero.viewCV") }}
         <ArrowUpRight class="size-4" />
-      </a> -->
+      </a>
       <a
         href="https://linkedin.com/in/johanbautista"
         target="_blank"

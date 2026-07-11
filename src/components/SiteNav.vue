@@ -6,9 +6,10 @@ import LanguageToggle from "./LanguageToggle.vue";
 const { t } = useI18n();
 
 const links = [
-  { key: "about", href: "#about" },
-  { key: "work", href: "#projects" },
+  // { key: "about", href: "#about" },
+  { key: "experience", href: "#experience" },
   { key: "stack", href: "#stack" },
+  { key: "work", href: "#projects" },
   { key: "contact", href: "#contact" },
 ];
 const textLogo = "</>";
