@@ -2,7 +2,7 @@
 
 Personal portfolio and resume website built with Vue 3 and TypeScript.
 
-**Live preview:** [johandev.com](https://johandev.com)
+**Live preview:** [johandev.com](https://johanbautista.dev/)
 
 ## About
 
@@ -10,15 +10,15 @@ A single-page portfolio showcasing professional experience, technical skills, an
 
 ## Tech Stack
 
-| Layer      | Technologies                                      |
-| ---------- | ------------------------------------------------- |
-| Framework  | Vue 3 (Composition API)                           |
-| Language   | TypeScript                                        |
-| Styling    | Tailwind CSS v4                                   |
-| Icons      | Lucide Vue Next                                   |
-| i18n       | vue-i18n (EN / ES)                                |
-| Build      | Vite 6                                            |
-| Utilities  | clsx, tailwind-merge, class-variance-authority    |
+| Layer     | Technologies                                   |
+| --------- | ---------------------------------------------- |
+| Framework | Vue 3 (Composition API)                        |
+| Language  | TypeScript                                     |
+| Styling   | Tailwind CSS v4                                |
+| Icons     | Lucide Vue Next                                |
+| i18n      | vue-i18n (EN / ES)                             |
+| Build     | Vite 6                                         |
+| Utilities | clsx, tailwind-merge, class-variance-authority |
 
 ## Features
 
@@ -31,15 +31,15 @@ A single-page portfolio showcasing professional experience, technical skills, an
 
 ## Sections
 
-| Section        | Description                                                       |
-| -------------- | ----------------------------------------------------------------- |
-| Hero           | Name, role, CTA buttons (CV, LinkedIn, GitHub, Email)             |
-| About          | Summary and key highlights                                        |
-| Experience     | Tabbed timeline: work experience and education                    |
-| Highlights     | Performance and impact metrics                                    |
-| Tech Stack     | Categorized technical skills                                      |
-| Projects       | Featured work with descriptions and tech tags                     |
-| Contact        | LinkedIn and email links                                          |
+| Section    | Description                                           |
+| ---------- | ----------------------------------------------------- |
+| Hero       | Name, role, CTA buttons (CV, LinkedIn, GitHub, Email) |
+| About      | Summary and key highlights                            |
+| Experience | Tabbed timeline: work experience and education        |
+| Highlights | Performance and impact metrics                        |
+| Tech Stack | Categorized technical skills                          |
+| Projects   | Featured work with descriptions and tech tags         |
+| Contact    | LinkedIn and email links                              |
 
 ## Project Structure
 
@@ -74,12 +74,12 @@ npm run preview
 
 ## Scripts
 
-| Command           | Description                          |
-| ----------------- | ------------------------------------ |
-| `npm run dev`     | Start Vite dev server                |
-| `npm run build`   | Type-check + production build        |
-| `npm run preview` | Preview production build locally     |
-| `npm run lint`    | Run ESLint                           |
+| Command           | Description                      |
+| ----------------- | -------------------------------- |
+| `npm run dev`     | Start Vite dev server            |
+| `npm run build`   | Type-check + production build    |
+| `npm run preview` | Preview production build locally |
+| `npm run lint`    | Run ESLint                       |
 
 ## Contact
 
