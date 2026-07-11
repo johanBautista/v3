@@ -116,8 +116,8 @@ export default {
         period: "Jun 2026 – Actualidad",
         role: "Frontend Engineer",
         points: [
-          "Defino la arquitectura de la interfaz e implemento un Design System basado en Design Tokens y estilos atómicos, garantizando consistencia visual, escalabilidad y reutilización entre aplicaciones.",
-          "Impulso buenas prácticas de ingeniería mediante revisiones de código, estándares de arquitectura frontend y desarrollo ágil orientado a software mantenible y de alta calidad.",
+          "Diseño e implementación de arquitecturas de interfaz y Design Systems basados en Design Tokens y estilos atómicos, asegurando escalabilidad y reutilización de componentes.",
+          "Promoción de estándares de desarrollo frontend, ejecución de code reviews y optimización de flujos de trabajo ágiles para garantizar código mantenible y de alta calidad.",
         ],
         tech: [
           "Vue 3",

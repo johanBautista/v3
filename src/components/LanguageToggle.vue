@@ -4,11 +4,11 @@ import i18n from "@/i18n";
 
 const { t } = useI18n();
 
-const codes = ["en", "es"] as const;
+const codes = ["es", "en"] as const;
 
 const locale = i18n.global.locale;
 
-function setLang(code: "en" | "es") {
+function setLang(code: "es" | "en") {
   locale.value = code;
 }
 </script>

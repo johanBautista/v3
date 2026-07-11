@@ -116,8 +116,8 @@ export default {
         period: "Jun 2026 – Present",
         role: "Frontend Engineer",
         points: [
-          "Define UI architecture and implement a Design System based on Design Tokens and atomic styles, ensuring visual consistency, scalability and reusability across applications.",
-          "Drive engineering best practices through code reviews, frontend architecture standards and agile development focused on maintainable, high-quality software.",
+          "Design and implementation of interface architectures and Design Systems based on Design Tokens and atomic design, ensuring scalability and component reuse.",
+          "Promotion of frontend development standards, execution of code reviews, and optimization of agile workflows to guarantee maintainable, high-quality code.",
         ],
         tech: [
           "Vue 3",
